@@ -1,0 +1,25 @@
+{
+  "_demo": "Factura ficticia. Academia alemana factura un curso exento (E) y material con IVA al 19 % a una empresa alemana; parte ya pagada (XRechnung B2B). Fictitious.",
+  "perfil": "xrechnung",
+  "numero": "AK-2026-554",
+  "fecha": "2026-11-27",
+  "vencimiento": "2026-12-11",
+  "entrega": "2026-11-26",
+  "moneda": "EUR",
+  "referencia_comprador": "HR-Weiterbildung-26",
+  "condiciones_pago": "Restbetrag zahlbar innerhalb von 14 Tagen.",
+  "medio_pago": "58",
+  "iban": "DE55876543210000654321",
+  "pagado": 500,
+  "referencia_pago": "AK-2026-554",
+  "motivos_exencion": {"E": "Steuerfrei nach § 4 Nr. 21 UStG"},
+  "vendedor": {"nombre": "Akademie Lernwerk (demo)", "calle": "Schulstraße 5", "cp": "80331", "ciudad": "München", "pais": "DE",
+               "id_iva": "DE000000003", "email": "rechnung@lernwerk.example", "contacto": "Jonas Weber", "telefono": "+49 89 0000000",
+               "contacto_email": "jonas.weber@lernwerk.example"},
+  "comprador": {"nombre": "Kundenwerk GmbH (demo)", "calle": "Hafenweg 3", "cp": "20457", "ciudad": "Hamburg", "pais": "DE",
+                "id_iva": "DE000000002", "email": "invoices@kundenwerk.example"},
+  "lineas": [
+    {"id": "1", "nombre": "Schulung E-Rechnung für Buchhaltung (2 Tage)", "cantidad": 6, "unidad": "C62", "precio": 390, "iva_categoria": "E", "iva_tasa": 0},
+    {"id": "2", "nombre": "Schulungsunterlagen (gedruckt)", "cantidad": 6, "unidad": "C62", "precio": 24.9, "iva_categoria": "S", "iva_tasa": 19}
+  ]
+}

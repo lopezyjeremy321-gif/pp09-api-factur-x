@@ -1,0 +1,22 @@
+name: pruebas
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install factur-x==7.10 saxonche==13.1.1 lxml==6.2.1 reportlab==5.1.3 pikepdf==10.18.3 pypdf==7.2.0 fastapi==0.165.0 uvicorn==0.55.0 httpx==0.29.0
+      # Unitarias: validación oficial, conversión, revisor JS = Python (node), API, textos.
+      # La evaluación completa (scripts/evaluar.py) además necesita veraPDF para el control PDF/A-3b.
+      - run: python -m unittest discover -s tests -t . -v

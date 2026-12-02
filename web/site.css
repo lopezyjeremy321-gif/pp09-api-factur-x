@@ -1,0 +1,61 @@
+/* P9 · API Factur-X / XRechnung. Identidad «libro de facturas»: papel crudo, tinta, verde contable y sello rojo. Tokens en 3 capas. */
+@font-face{font-family:"Commissioner";font-weight:400;font-display:swap;src:url(/fonts/Commissioner-400.woff2) format("woff2")}
+@font-face{font-family:"Commissioner";font-weight:700;font-display:swap;src:url(/fonts/Commissioner-700.woff2) format("woff2")}
+@font-face{font-family:"Spline Sans Mono";font-weight:400;font-display:swap;src:url(/fonts/SplineSansMono-400.woff2) format("woff2")}
+@font-face{font-family:"Spline Sans Mono";font-weight:600;font-display:swap;src:url(/fonts/SplineSansMono-600.woff2) format("woff2")}
+/* Capa 1 · primitivos */
+:root{--paper-50:#f7f5ef;--paper-0:#fffdf8;--paper-100:#ece8dc;--rule-200:#d6d0c0;--ink-950:#17202a;--ink-600:#4a5360;--ledger-800:#0f4c45;--ledger-700:#125c54;--ledger-100:#dcebe6;
+--stamp-700:#a1301f;--stamp-100:#f6e1dc;--night-950:#0f1514;--night-900:#161e1d;--night-800:#1e2827;--night-600:#3a4a48;--mint-300:#7fd6c6;--coral-300:#ffa08f;
+/* Capa 2 · semántica */
+--bg:var(--paper-50);--surface:var(--paper-0);--surface-2:var(--paper-100);--line:var(--rule-200);--text:var(--ink-950);--muted:var(--ink-600);--accent:var(--ledger-700);
+--accent-soft:var(--ledger-100);--danger:var(--stamp-700);--danger-soft:var(--stamp-100);--link:var(--ledger-700);--focus:var(--ledger-700);
+--hero-bg:var(--ledger-800);--hero-text:#f3f7f5;--hero-muted:#c9dcd6;--sheet-bg:var(--paper-0);--sheet-text:var(--ink-950);--sheet-muted:var(--ink-600);
+/* Capa 3 · componentes */
+--radius:6px;--wrap:1120px;--btn-bg:var(--ledger-700);--btn-text:#ffffff;--code-bg:var(--surface-2)}
+@media (prefers-color-scheme:dark){:root{--bg:var(--night-950);--surface:var(--night-900);--surface-2:var(--night-800);--line:var(--night-600);--text:#e9efec;--muted:#b9c6c2;
+--accent:var(--mint-300);--accent-soft:#1d3a35;--danger:var(--coral-300);--danger-soft:#3b211d;--link:var(--mint-300);--focus:var(--mint-300);--hero-bg:#0a2724;
+--sheet-bg:var(--night-900);--sheet-text:#e9efec;--sheet-muted:#b9c6c2;--btn-bg:var(--mint-300);--btn-text:#0f1514}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "Commissioner",system-ui,sans-serif}
+a{color:var(--link)}h1,h2,h3{font-weight:700;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}h2{font-size:clamp(1.6rem,3vw,2.2rem)}h3{font-size:1.2rem}
+code,pre,.mono{font-family:"Spline Sans Mono",ui-monospace,monospace}code{font-size:.88em;background:var(--code-bg);padding:1px 5px;border-radius:4px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:16px;top:12px;z-index:9;background:var(--surface);color:var(--text);padding:10px 14px;border-radius:8px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}section{padding:44px 0;border-top:1px solid var(--line)}.lead{max-width:70ch;color:var(--muted)}
+/* Hallmark: la prueba técnica presentada como una factura, con los resultados reales como líneas y el veredicto como total */
+.hallmark{background:var(--hero-bg);color:var(--hero-text)}.hallmark a{color:var(--hero-text)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:var(--wrap);margin:0 auto;padding:20px 16px 0;font-family:"Spline Sans Mono",monospace;font-size:.85rem}
+.hero{max-width:var(--wrap);margin:0 auto;padding:28px 16px 48px;display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:start}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2rem,4.4vw,3.1rem);max-width:20ch}.hero p{color:var(--hero-muted);max-width:60ch}.kicker{font-family:"Spline Sans Mono",monospace;font-size:.85rem;color:var(--hero-muted);letter-spacing:.04em;text-transform:uppercase}
+.acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.sheet{background:var(--sheet-bg);color:var(--sheet-text);border-radius:4px;padding:22px 22px 18px;box-shadow:0 18px 40px rgba(0,0,0,.28);position:relative;font-size:.92rem}
+.sheet-h{display:flex;justify-content:space-between;gap:10px;border-bottom:2px solid var(--sheet-text);padding-bottom:8px;margin-bottom:10px;flex-wrap:wrap}
+.sheet-h strong{font-size:1.05rem}.sheet-h span{font-family:"Spline Sans Mono",monospace;color:var(--sheet-muted);font-size:.8rem}
+.sheet table{width:100%;border-collapse:collapse}.sheet td{padding:6px 0;border-bottom:1px dashed var(--line);vertical-align:top}.sheet td.n{text-align:right;font-family:"Spline Sans Mono",monospace;white-space:nowrap;padding-left:10px}
+.sheet .sub{display:block;color:var(--sheet-muted);font-size:.8rem}.sheet tr.total td{border-bottom:0;border-top:2px solid var(--sheet-text);font-weight:700;padding-top:10px}
+.sello{position:absolute;right:16px;bottom:-14px;transform:rotate(-6deg);border:3px solid var(--danger);color:var(--danger);background:var(--sheet-bg);font:600 .8rem "Spline Sans Mono",monospace;padding:4px 10px;border-radius:4px;letter-spacing:.06em}
+.cta{display:inline-block;background:var(--btn-bg);color:var(--btn-text);font-weight:700;text-decoration:none;padding:11px 18px;border-radius:6px;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
+.hallmark .cta{background:#ffffff;color:var(--ledger-800)}.cta.sec{background:transparent;color:inherit;border:1px solid currentColor}.hallmark .cta.sec{background:transparent;color:var(--hero-text)}
+/* Tablas */
+.tabla{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);font-size:.93rem}
+.tabla th,.tabla td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}.tabla th{background:var(--surface-2)}
+.scroll{overflow-x:auto;max-width:100%}.ok-t{color:var(--accent);font-weight:700}.ko-t{color:var(--danger);font-weight:700}
+.estado{display:inline-block;font:600 .78rem "Spline Sans Mono",monospace;padding:2px 7px;border-radius:4px;white-space:nowrap}
+.estado.conf{background:var(--accent-soft);color:var(--text)}.estado.pend{background:var(--danger-soft);color:var(--text)}
+/* Revisor */
+.revisor{display:grid;grid-template-columns:1fr 1.3fr;gap:24px;align-items:start}@media (max-width:860px){.revisor{grid-template-columns:1fr}}
+.form-rv{display:grid;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}.form-rv label{font-weight:700}
+.form-rv .cta{justify-self:start;margin-top:8px}.form-rv .nota{color:var(--muted);font-size:.88rem;margin:0}
+input,select{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--muted);border-radius:6px;padding:8px 10px;width:100%;max-width:100%}
+.rv-salida{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:var(--radius);padding:14px 16px;min-height:120px}
+.rv-estado{font-weight:700;margin:0 0 4px}.rv-estado.mal{color:var(--danger)}.rv-estado.bien{color:var(--accent)}.rv-meta{font:.8rem "Spline Sans Mono",monospace;color:var(--muted);margin:0 0 10px;overflow-wrap:anywhere}
+.rv-reglas{list-style:none;padding:0;margin:0;display:grid;gap:4px}.rv-reglas li{display:grid;grid-template-columns:1.4em 7.5em 1fr;gap:6px;font-size:.88rem;align-items:baseline}
+.rv-reglas li.ko{background:var(--danger-soft);border-radius:4px}.rv-reglas .rv-icono{font-weight:700;text-align:center}.rv-reglas li.ok .rv-icono{color:var(--accent)}.rv-reglas li.ko .rv-icono{color:var(--danger)}
+.rv-oficial{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line)}
+pre{background:var(--code-bg);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;overflow-x:auto;font-size:.84rem;line-height:1.5;max-width:100%}
+.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:18px 0}.cifra{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+.cifra b{display:block;font:600 1.9rem "Spline Sans Mono",monospace;color:var(--accent)}.cifra span{color:var(--muted);font-size:.9rem}
+.no{list-style:none;padding:0}.no li{padding-left:28px;position:relative;margin:8px 0;max-width:75ch}.no li::before{content:"✕";position:absolute;left:4px;color:var(--danger);font-weight:700}
+.aviso{border-left:4px solid var(--accent);background:var(--surface);padding:10px 14px;max-width:80ch}
+details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}
+footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}

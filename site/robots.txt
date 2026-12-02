@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pp09-api-factur-x.vercel.app/sitemap.xml

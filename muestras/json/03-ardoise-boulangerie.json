@@ -1,0 +1,21 @@
+{
+  "_demo": "Factura ficticia. Editor de software francés factura a un comercio francés (Factur-X EN 16931, TVA 20 %). Fictitious.",
+  "perfil": "en16931",
+  "numero": "ARD-F-2026-0912",
+  "fecha": "2026-11-25",
+  "vencimiento": "2026-12-25",
+  "moneda": "EUR",
+  "referencia_comprador": "BOUL-PORT",
+  "condiciones_pago": "Paiement à 30 jours. Pénalités de retard : 3 fois le taux d'intérêt légal.",
+  "medio_pago": "58",
+  "iban": "FR7199999000000000000012345",
+  "vendedor": {"nombre": "Logiciel Ardoise SAS (demo)", "calle": "12 rue des Tuiles", "cp": "69002", "ciudad": "Lyon", "pais": "FR",
+               "id_iva": "FR00000000000", "id_legal": "000000000", "id_legal_esquema": "0002", "email": "factures@ardoise.example"},
+  "comprador": {"nombre": "Boulangerie du Port (demo)", "calle": "4 quai Saint-Antoine", "cp": "13002", "ciudad": "Marseille", "pais": "FR",
+                "id_iva": "FR11000000000", "email": "compta@boulangerie-port.example"},
+  "lineas": [
+    {"id": "1", "nombre": "Abonnement caisse Ardoise - décembre 2026", "cantidad": 1, "unidad": "C62", "precio": 49, "descripcion": "Logiciel de caisse en ligne, 1 point de vente", "iva_categoria": "S", "iva_tasa": 20},
+    {"id": "2", "nombre": "Terminal supplémentaire", "cantidad": 2, "unidad": "C62", "precio": 12.5, "iva_categoria": "S", "iva_tasa": 20},
+    {"id": "3", "nombre": "Formation à distance", "cantidad": 1.5, "unidad": "HUR", "precio": 60, "iva_categoria": "S", "iva_tasa": 20}
+  ]
+}

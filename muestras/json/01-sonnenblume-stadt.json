@@ -1,0 +1,24 @@
+{
+  "_demo": "Factura ficticia. Panadería alemana factura a una administración pública alemana (XRechnung, B2G). Fictitious.",
+  "perfil": "xrechnung",
+  "numero": "BS-2026-1187",
+  "fecha": "2026-11-20",
+  "vencimiento": "2026-12-04",
+  "entrega": "2026-11-19",
+  "moneda": "EUR",
+  "referencia_comprador": "04011000-12345-34",
+  "nota": "Catering für die Bürgerversammlung am 19.11.2026 (demo).",
+  "condiciones_pago": "Zahlbar innerhalb von 14 Tagen ohne Abzug.",
+  "medio_pago": "58",
+  "iban": "DE40123456780000123456",
+  "vendedor": {"nombre": "Bäckerei Sonnenblume (demo)", "calle": "Lindenstraße 12", "cp": "10115", "ciudad": "Berlin", "pais": "DE",
+               "id_iva": "DE000000001", "email": "rechnung@sonnenblume.example", "contacto": "Greta Sonnenblume", "telefono": "+49 30 0000000",
+               "contacto_email": "greta@sonnenblume.example"},
+  "comprador": {"nombre": "Stadtverwaltung Musterstadt (demo)", "calle": "Rathausplatz 1", "cp": "10117", "ciudad": "Berlin", "pais": "DE",
+                "email": "erechnung@musterstadt.example"},
+  "lineas": [
+    {"id": "1", "nombre": "Brötchen gemischt", "cantidad": 120, "unidad": "H87", "precio": 0.65, "iva_categoria": "S", "iva_tasa": 7},
+    {"id": "2", "nombre": "Apfelkuchen (Blech)", "cantidad": 4, "unidad": "H87", "precio": 28.5, "iva_categoria": "S", "iva_tasa": 7},
+    {"id": "3", "nombre": "Lieferung und Aufbau", "cantidad": 1.5, "unidad": "HUR", "precio": 42, "iva_categoria": "S", "iva_tasa": 19}
+  ]
+}

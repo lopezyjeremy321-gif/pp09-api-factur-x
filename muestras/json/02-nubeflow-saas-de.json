@@ -1,0 +1,27 @@
+{
+  "_demo": "Factura ficticia. SaaS español factura su suscripción a una empresa alemana: inversión del sujeto pasivo (AE), XRechnung B2B. Fictitious.",
+  "perfil": "xrechnung",
+  "numero": "NF-2027-000318",
+  "fecha": "2026-11-30",
+  "vencimiento": "2026-12-30",
+  "entrega": "2026-11-30",
+  "moneda": "EUR",
+  "referencia_comprador": "PO-4711",
+  "referencia_pedido": "PO-4711",
+  "periodo_inicio": "2026-12-01",
+  "periodo_fin": "2026-12-31",
+  "referencia_pago": "NF-2027-000318",
+  "condiciones_pago": "Net 30 days.",
+  "medio_pago": "58",
+  "iban": "ES5399990000000000012345",
+  "motivos_exencion": {"AE": "Reverse charge - Steuerschuldnerschaft des Leistungsempfängers"},
+  "vendedor": {"nombre": "Nubeflow Software S.L. (demo)", "calle": "Calle de la Nube 7", "cp": "46001", "ciudad": "Valencia", "pais": "ES",
+               "id_iva": "ESB00000000", "email": "billing@nubeflow.example", "contacto": "Billing team", "telefono": "+34 960 000 000",
+               "contacto_email": "billing@nubeflow.example"},
+  "comprador": {"nombre": "Kundenwerk GmbH (demo)", "calle": "Hafenweg 3", "cp": "20457", "ciudad": "Hamburg", "pais": "DE",
+                "id_iva": "DE000000002", "email": "invoices@kundenwerk.example"},
+  "lineas": [
+    {"id": "1", "nombre": "Nubeflow Team plan - December 2026 (25 seats)", "cantidad": 25, "unidad": "C62", "precio": 18, "iva_categoria": "AE", "iva_tasa": 0},
+    {"id": "2", "nombre": "Extra storage 500 GB", "cantidad": 1, "unidad": "C62", "precio": 40, "iva_categoria": "AE", "iva_tasa": 0}
+  ]
+}

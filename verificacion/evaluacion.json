@@ -1,0 +1,1816 @@
+{
+ "fecha": "2026-12-02",
+ "artefactos": {
+  "en16931_schematron": "1.3.17",
+  "xrechnung_schematron": "2.6.0 (XRechnung 3.0.2)",
+  "xsd_cii": "UN/CEFACT D16B",
+  "xsd_facturx": "Factur-X 1.09 EN16931 (factur-x 7.10)",
+  "xsd_ubl": "OASIS UBL 2.1"
+ },
+ "muestras_validas": {
+  "total": 12,
+  "validas": 12,
+  "detalle": [
+   {
+    "archivo": "01-sonnenblume-stadt.cii.xml",
+    "perfil": "xrechnung",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "avisos": 0
+   },
+   {
+    "archivo": "01-sonnenblume-stadt.ubl.xml",
+    "perfil": "xrechnung",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "avisos": 0
+   },
+   {
+    "archivo": "02-nubeflow-saas-de.cii.xml",
+    "perfil": "xrechnung",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "avisos": 0
+   },
+   {
+    "archivo": "02-nubeflow-saas-de.ubl.xml",
+    "perfil": "xrechnung",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "avisos": 0
+   },
+   {
+    "archivo": "03-ardoise-boulangerie.cii.xml",
+    "perfil": "en16931",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "avisos": 0
+   },
+   {
+    "archivo": "03-ardoise-boulangerie.ubl.xml",
+    "perfil": "en16931",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "avisos": 0
+   },
+   {
+    "archivo": "04-villanueva-sonnenblume.cii.xml",
+    "perfil": "en16931",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "avisos": 0
+   },
+   {
+    "archivo": "04-villanueva-sonnenblume.ubl.xml",
+    "perfil": "en16931",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "avisos": 0
+   },
+   {
+    "archivo": "05-akademie-schulung.cii.xml",
+    "perfil": "xrechnung",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "avisos": 0
+   },
+   {
+    "archivo": "05-akademie-schulung.ubl.xml",
+    "perfil": "xrechnung",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "avisos": 0
+   },
+   {
+    "archivo": "06-cuadernia-atelier.cii.xml",
+    "perfil": "en16931",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "avisos": 0
+   },
+   {
+    "archivo": "06-cuadernia-atelier.ubl.xml",
+    "perfil": "en16931",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "avisos": 0
+   }
+  ]
+ },
+ "errores_sembrados": {
+  "total": 30,
+  "rechazadas": 30,
+  "regla_correcta": 30,
+  "regla_correcta_solo_oficial": 28,
+  "detalle": [
+   {
+    "id": "E01",
+    "muestra": "03",
+    "sintaxis": "cii",
+    "error_es": "Sin número de factura",
+    "error_en": "Invoice number removed",
+    "esperado": [
+     "BR-02",
+     "XSD"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-02",
+     "XSD"
+    ]
+   },
+   {
+    "id": "E02",
+    "muestra": "03",
+    "sintaxis": "ubl",
+    "error_es": "Sin fecha de emisión",
+    "error_en": "Issue date removed",
+    "esperado": [
+     "BR-03",
+     "XSD"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-03",
+     "XSD"
+    ]
+   },
+   {
+    "id": "E03",
+    "muestra": "04",
+    "sintaxis": "cii",
+    "error_es": "Moneda «EURO» (no ISO 4217)",
+    "error_en": "Currency 'EURO' (not ISO 4217)",
+    "esperado": [
+     "BR-CL-04"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-CL-04"
+    ]
+   },
+   {
+    "id": "E04",
+    "muestra": "03",
+    "sintaxis": "ubl",
+    "error_es": "Suma de líneas declarada mal (BT-106)",
+    "error_en": "Wrong sum of line amounts (BT-106)",
+    "esperado": [
+     "BR-CO-10"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-CO-10",
+     "BR-CO-13"
+    ]
+   },
+   {
+    "id": "E05",
+    "muestra": "03",
+    "sintaxis": "cii",
+    "error_es": "IVA total que no cuadra con el desglose",
+    "error_en": "Total VAT does not match breakdown",
+    "esperado": [
+     "BR-CO-14"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-CO-14",
+     "BR-CO-15"
+    ]
+   },
+   {
+    "id": "E06",
+    "muestra": "05",
+    "sintaxis": "ubl",
+    "error_es": "Total con IVA ≠ neto + IVA",
+    "error_en": "Total with VAT ≠ net + VAT",
+    "esperado": [
+     "BR-CO-15"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-CO-15",
+     "BR-CO-16"
+    ]
+   },
+   {
+    "id": "E07",
+    "muestra": "05",
+    "sintaxis": "cii",
+    "error_es": "Importe a pagar no descuenta lo pagado",
+    "error_en": "Amount due ignores prepaid amount",
+    "esperado": [
+     "BR-CO-16"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-CO-16"
+    ]
+   },
+   {
+    "id": "E08",
+    "muestra": "01",
+    "sintaxis": "cii",
+    "error_es": "XRechnung sin referencia del comprador (Leitweg-ID)",
+    "error_en": "XRechnung without buyer reference (Leitweg-ID)",
+    "esperado": [
+     "BR-DE-15"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-DE-15"
+    ]
+   },
+   {
+    "id": "E09",
+    "muestra": "01",
+    "sintaxis": "ubl",
+    "error_es": "XRechnung sin teléfono de contacto del vendedor",
+    "error_en": "XRechnung without seller contact phone",
+    "esperado": [
+     "BR-DE-6"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-DE-6"
+    ]
+   },
+   {
+    "id": "E10",
+    "muestra": "03",
+    "sintaxis": "cii",
+    "error_es": "IVA estándar sin NIF-IVA del vendedor",
+    "error_en": "Standard VAT without seller VAT ID",
+    "esperado": [
+     "BR-S-02",
+     "BR-CO-26"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-S-02"
+    ]
+   },
+   {
+    "id": "E11",
+    "muestra": "06",
+    "sintaxis": "ubl",
+    "error_es": "NIF-IVA sin prefijo de país",
+    "error_en": "VAT ID without country prefix",
+    "esperado": [
+     "BR-CO-09"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-CO-09"
+    ]
+   },
+   {
+    "id": "E12",
+    "muestra": "04",
+    "sintaxis": "cii",
+    "error_es": "Inversión del sujeto pasivo sin motivo de exención",
+    "error_en": "Reverse charge without exemption reason",
+    "esperado": [
+     "BR-AE-10"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-AE-10"
+    ]
+   },
+   {
+    "id": "E13",
+    "muestra": "02",
+    "sintaxis": "ubl",
+    "error_es": "Inversión del sujeto pasivo sin NIF-IVA del comprador",
+    "error_en": "Reverse charge without buyer VAT ID",
+    "esperado": [
+     "BR-AE-02",
+     "BR-AE-03",
+     "BR-AE-04"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-AE-02"
+    ]
+   },
+   {
+    "id": "E14",
+    "muestra": "03",
+    "sintaxis": "ubl",
+    "error_es": "Línea con IVA estándar al 0 %",
+    "error_en": "Standard-rated line at 0 %",
+    "esperado": [
+     "BR-S-05"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-S-05",
+     "BR-S-08"
+    ]
+   },
+   {
+    "id": "E15",
+    "muestra": "01",
+    "sintaxis": "cii",
+    "error_es": "Cuota de IVA de un tipo mal calculada",
+    "error_en": "VAT category amount miscalculated",
+    "esperado": [
+     "BR-S-09",
+     "BR-CO-17"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-CO-14",
+     "BR-CO-17",
+     "BR-S-09"
+    ]
+   },
+   {
+    "id": "E16",
+    "muestra": "06",
+    "sintaxis": "cii",
+    "error_es": "Código de país «XX»",
+    "error_en": "Country code 'XX'",
+    "esperado": [
+     "BR-CL-14"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-CL-14"
+    ]
+   },
+   {
+    "id": "E17",
+    "muestra": "04",
+    "sintaxis": "ubl",
+    "error_es": "Unidad de medida inventada «PIECES»",
+    "error_en": "Made-up unit of measure 'PIECES'",
+    "esperado": [
+     "BR-CL-23"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-CL-23"
+    ]
+   },
+   {
+    "id": "E18",
+    "muestra": "03",
+    "sintaxis": "cii",
+    "error_es": "Categoría de IVA «Q» inexistente",
+    "error_en": "Non-existent VAT category 'Q'",
+    "esperado": [
+     "BR-CL-17",
+     "BR-CL-18",
+     "XSD"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-CL-18",
+     "BR-S-08"
+    ]
+   },
+   {
+    "id": "E19",
+    "muestra": "06",
+    "sintaxis": "ubl",
+    "error_es": "Factura sin ninguna línea",
+    "error_en": "Invoice without any line",
+    "esperado": [
+     "BR-16",
+     "XSD"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-16",
+     "BR-AE-08",
+     "BR-CO-10",
+     "XSD"
+    ]
+   },
+   {
+    "id": "E20",
+    "muestra": "02",
+    "sintaxis": "cii",
+    "error_es": "Línea sin nombre de artículo",
+    "error_en": "Line without item name",
+    "esperado": [
+     "BR-25",
+     "XSD"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-25",
+     "PEPPOL-EN16931-R008"
+    ]
+   },
+   {
+    "id": "E21",
+    "muestra": "03",
+    "sintaxis": "ubl",
+    "error_es": "Precio neto negativo en una línea",
+    "error_en": "Negative net price on a line",
+    "esperado": [
+     "BR-27"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-27"
+    ]
+   },
+   {
+    "id": "E22",
+    "muestra": "05",
+    "sintaxis": "ubl",
+    "error_es": "Identificador de especificación de XRechnung 2.0",
+    "error_en": "XRechnung 2.0 specification identifier",
+    "esperado": [
+     "XR-SCENARIO"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": false,
+    "reglas": [
+     "XR-SCENARIO"
+    ]
+   },
+   {
+    "id": "E23",
+    "muestra": "05",
+    "sintaxis": "cii",
+    "error_es": "XRechnung con transferencia pero sin IBAN",
+    "error_en": "XRechnung credit transfer without IBAN",
+    "esperado": [
+     "BR-DE-23-a"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-DE-23-a",
+     "CII-SR-470"
+    ]
+   },
+   {
+    "id": "E24",
+    "muestra": "01",
+    "sintaxis": "ubl",
+    "error_es": "XRechnung sin ciudad del vendedor",
+    "error_en": "XRechnung without seller city",
+    "esperado": [
+     "BR-DE-3"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-DE-3"
+    ]
+   },
+   {
+    "id": "E25",
+    "muestra": "02",
+    "sintaxis": "cii",
+    "error_es": "XRechnung sin código postal del comprador",
+    "error_en": "XRechnung without buyer post code",
+    "esperado": [
+     "BR-DE-9"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-DE-9"
+    ]
+   },
+   {
+    "id": "E26",
+    "muestra": "06",
+    "sintaxis": "ubl",
+    "error_es": "Importe pendiente sin vencimiento ni condiciones de pago",
+    "error_en": "Amount due without due date or payment terms",
+    "esperado": [
+     "BR-CO-25"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": false,
+    "reglas": [
+     "BR-CO-25"
+    ]
+   },
+   {
+    "id": "E27",
+    "muestra": "04",
+    "sintaxis": "cii",
+    "error_es": "Tipo de documento «999»",
+    "error_en": "Document type code '999'",
+    "esperado": [
+     "BR-CL-01"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-CL-01"
+    ]
+   },
+   {
+    "id": "E28",
+    "muestra": "02",
+    "sintaxis": "ubl",
+    "error_es": "XRechnung sin dirección electrónica del vendedor",
+    "error_en": "XRechnung without seller electronic address",
+    "esperado": [
+     "PEPPOL-EN16931-R020"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "PEPPOL-EN16931-R020"
+    ]
+   },
+   {
+    "id": "E29",
+    "muestra": "03",
+    "sintaxis": "cii",
+    "error_es": "XML cortado a la mitad (archivo dañado)",
+    "error_en": "XML truncated halfway (corrupted file)",
+    "esperado": [
+     "XML"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "XML"
+    ]
+   },
+   {
+    "id": "E30",
+    "muestra": "04",
+    "sintaxis": "ubl",
+    "error_es": "Sin nombre del vendedor",
+    "error_en": "Seller name removed",
+    "esperado": [
+     "BR-06",
+     "XSD"
+    ],
+    "rechazada": true,
+    "regla_esperada_detectada": true,
+    "detectada_solo_con_artefactos_oficiales": true,
+    "reglas": [
+     "BR-06"
+    ]
+   }
+  ]
+ },
+ "corpus_oficial": {
+  "total": 99,
+  "validas": 99,
+  "fuentes": {
+   "en16931-cii": "ConnectingEurope/eInvoicing-EN16931 validation-1.3.17 (EUPL-1.2)",
+   "en16931-ubl": "ConnectingEurope/eInvoicing-EN16931 validation-1.3.17 (EUPL-1.2)",
+   "xrechnung-testsuite": "itplr-kosit/xrechnung-testsuite v2026-08-31, instances/standard (Apache-2.0)"
+  },
+  "segundos_por_factura_media": 0.0114,
+  "detalle": [
+   {
+    "archivo": "en16931-cii/CII-BR-CO-10-RoundingIssue.xml",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "gross price / price discount (BT-147/BT-148); item identifiers (BT-155); party ids other than VAT number / e-mail address; payment means text (BT-82); preceding invoice reference (BG-3)"
+    }
+   },
+   {
+    "archivo": "en16931-cii/CII_business_example_01.xml",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT point date (BT-7); accounting reference (BT-19/BT-133); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to party (BG-13); gross price / price discount (BT-147/BT-148); invoice line period (BG-26); item attributes (BG-32); item classification (BT-158); item country of origin (BT-159); item identifiers (BT-155); item identifiers (BT-157); order line reference (BT-132); party global identifiers (BT-29/BT-46); payee (BG-10); several payment means or terms; supporting documents (BG-24); tax representative (BG-11)"
+    }
+   },
+   {
+    "archivo": "en16931-cii/CII_business_example_02.xml",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); multiple or coded notes; party global identifiers (BT-29/BT-46)"
+    }
+   },
+   {
+    "archivo": "en16931-cii/CII_business_example_Z.xml",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "item identifiers (BT-155); multiple or coded notes; party ids other than VAT number / e-mail address"
+    }
+   },
+   {
+    "archivo": "en16931-cii/CII_example1.xml",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "item identifiers (BT-155); multiple or coded notes; party ids other than VAT number / e-mail address; several payment means or terms"
+    }
+   },
+   {
+    "archivo": "en16931-cii/CII_example2.xml",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT point date (BT-7); accounting reference (BT-19/BT-133); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to party (BG-13); gross price / price discount (BT-147/BT-148); invoice line period (BG-26); item attributes (BG-32); item classification (BT-158); item country of origin (BT-159); item identifiers (BT-155); item identifiers (BT-157); order line reference (BT-132); party global identifiers (BT-29/BT-46); payee (BG-10); several payment means or terms; supporting documents (BG-24); tax representative (BG-11)"
+    }
+   },
+   {
+    "archivo": "en16931-cii/CII_example3.xml",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); party global identifiers (BT-29/BT-46)"
+    }
+   },
+   {
+    "archivo": "en16931-cii/CII_example4.xml",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "deliver-to party (BG-13); item identifiers (BT-155); party global identifiers (BT-29/BT-46); several payment means or terms"
+    }
+   },
+   {
+    "archivo": "en16931-cii/CII_example5.xml",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT accounting currency (BT-6); VAT point date (BT-7); accounting reference (BT-19/BT-133); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to party (BG-13); despatch advice reference (BT-16); direct debit (BG-19); gross price / price discount (BT-147/BT-148); invoice line period (BG-26); item attributes (BG-32); item country of origin (BT-159); item identifiers (BT-155); item identifiers (BT-156); item identifiers (BT-157); line object identifier (BT-128); multiple or coded notes; order line reference (BT-132); party global identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; payee (BG-10); payment means text (BT-82); preceding invoice reference (BG-3); project reference (BT-11); receiving advice reference (BT-15); sales order reference (BT-14); seller tax registration (BT-32); several payment means or terms; supporting documents (BG-24); tax representative (BG-11); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "en16931-cii/CII_example6.xml",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "cii": true,
+     "ubl": true,
+     "estado": "convertida"
+    }
+   },
+   {
+    "archivo": "en16931-cii/CII_example7.xml",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "address lines 2/3 and country subdivision; item identifiers (BT-155); order line reference (BT-132); party ids other than VAT number / e-mail address; several payment means or terms; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "en16931-cii/CII_example8.xml",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "deliver-to party (BG-13); item attributes (BG-32); party ids other than VAT number / e-mail address; several payment means or terms; supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "en16931-cii/CII_example9.xml",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "contract reference (BT-12); invoice line period (BG-26); item attributes (BG-32); several payment means or terms"
+    }
+   },
+   {
+    "archivo": "en16931-cii/XRechnung-O.xml",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to party (BG-13); invoice line period (BG-26); line object identifier (BT-128); party ids other than VAT number / e-mail address; payment account name (BT-85); payment means text (BT-82); seller tax registration (BT-32); supporting documents (BG-24)"
+    }
+   },
+   {
+    "archivo": "en16931-cii/huf_example_cii.xml",
+    "formato": "Factur-X / ZUGFeRD (CII)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "accounting reference (BT-19/BT-133); allowances/charges (BG-20/BG-21/BG-27/BG-28); invoice line period (BG-26); item attributes (BG-32); item country of origin (BT-159); item identifiers (BT-155); line object identifier (BT-128); multiple or coded notes; party ids other than VAT number / e-mail address; supporting documents (BG-24)"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/BIS3_Invoice_negativ.XML",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "accounting reference (BT-19/BT-133); contract reference (BT-12); deliver-to location (BG-15); invoice line period (BG-26); item country of origin (BT-159); item identifiers (BT-155); party identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/BIS3_Invoice_positive.XML",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "accounting reference (BT-19/BT-133); contract reference (BT-12); deliver-to location (BG-15); invoice line period (BG-26); item country of origin (BT-159); item identifiers (BT-155); party identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/guide-example1.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "item identifiers (BT-155); party identifiers (BT-29/BT-46); several payment means or terms"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/guide-example2.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT point date (BT-7); accounting reference (BT-19/BT-133); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to location (BG-15); gross price / price discount (BT-147/BT-148); invoice line period (BG-26); item attributes (BG-32); item classification (BT-158); item country of origin (BT-159); item identifiers (BT-155); item identifiers (BT-157); line notes (BT-127); order line reference (BT-132); party identifiers (BT-29/BT-46); payee (BG-10); price base quantity (BT-149); supporting documents (BG-24); tax representative (BG-11); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/guide-example3.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); party identifiers (BT-29/BT-46)"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/issue116.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "allowances/charges (BG-20/BG-21/BG-27/BG-28); legal registration (BT-30/BT-47); party ids other than VAT number / e-mail address; rounding amount (BT-114)"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/sample-discount-price.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT accounting currency (BT-6); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); gross price / price discount (BT-147/BT-148); item country of origin (BT-159); party identifiers (BT-29/BT-46); price base quantity (BT-149)"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/ubl-tc434-creditnote1.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "not a UBL Invoice / no es una factura UBL (las notas de crédito no están cubiertas)"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/ubl-tc434-example1.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "item identifiers (BT-155); party identifiers (BT-29/BT-46); several payment means or terms"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/ubl-tc434-example10.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT accounting currency (BT-6); item identifiers (BT-155); party identifiers (BT-29/BT-46); several payment means or terms"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/ubl-tc434-example2.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT point date code (BT-8); accounting reference (BT-19/BT-133); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to location (BG-15); gross price / price discount (BT-147/BT-148); invoice line period (BG-26); item attributes (BG-32); item classification (BT-158); item country of origin (BT-159); item identifiers (BT-155); item identifiers (BT-157); line notes (BT-127); order line reference (BT-132); party identifiers (BT-29/BT-46); payee (BG-10); price base quantity (BT-149); supporting documents (BG-24); tax representative (BG-11); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/ubl-tc434-example3.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); party identifiers (BT-29/BT-46)"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/ubl-tc434-example4.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "deliver-to location (BG-15); item identifiers (BT-155); party identifiers (BT-29/BT-46)"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/ubl-tc434-example5.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT accounting currency (BT-6); accounting reference (BT-19/BT-133); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to location (BG-15); deliver-to party (BG-13); despatch advice reference (BT-16); direct debit (BG-19); gross price / price discount (BT-147/BT-148); invoice line period (BG-26); item attributes (BG-32); item classification (BT-158); item country of origin (BT-159); item identifiers (BT-155); item identifiers (BT-157); legal registration (BT-30/BT-47); line notes (BT-127); line object identifier (BT-128); order line reference (BT-132); party identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; payee (BG-10); preceding invoice reference (BG-3); price base quantity (BT-149); project reference (BT-11); receiving advice reference (BT-15); sales order reference (BT-14); supporting documents (BG-24); tax representative (BG-11); tender reference (BT-17); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/ubl-tc434-example6.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "cii": true,
+     "ubl": true,
+     "estado": "convertida"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/ubl-tc434-example7.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "address lines 2/3 and country subdivision; item identifiers (BT-155); order line reference (BT-132); party identifiers (BT-29/BT-46); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/ubl-tc434-example8.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT point date (BT-7); deliver-to location (BG-15); item attributes (BG-32); party identifiers (BT-29/BT-46); price base quantity (BT-149); supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "en16931-ubl/ubl-tc434-example9.xml",
+    "formato": "UBL (EN 16931 / Peppol)",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "contract reference (BT-12); item attributes (BG-32); price base quantity (BT-149)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.01a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "invoice line period (BG-26); item classification (BT-158); item identifiers (BT-155); legal registration (BT-30/BT-47); line notes (BT-127); multiple or coded notes; order line reference (BT-132); party identifiers (BT-29/BT-46); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.01a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "invoice line period (BG-26); item classification (BT-158); item identifiers (BT-155); multiple or coded notes; order line reference (BT-132); party ids other than VAT number / e-mail address; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.02a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "item identifiers (BT-155); legal registration (BT-30/BT-47); multiple or coded notes; party identifiers (BT-29/BT-46); payee (BG-10); sales order reference (BT-14); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.02a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "item identifiers (BT-155); multiple or coded notes; party ids other than VAT number / e-mail address; payee (BG-10); sales order reference (BT-14); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.03a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "address lines 2/3 and country subdivision; contract reference (BT-12); item identifiers (BT-155); legal registration (BT-30/BT-47); multiple or coded notes; party identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.03a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "address lines 2/3 and country subdivision; contract reference (BT-12); item identifiers (BT-155); multiple or coded notes; party ids other than VAT number / e-mail address; seller tax registration (BT-32); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.04a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "address lines 2/3 and country subdivision; legal registration (BT-30/BT-47); multiple or coded notes; party ids other than VAT number / e-mail address; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.04a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "address lines 2/3 and country subdivision; multiple or coded notes; party ids other than VAT number / e-mail address; seller tax registration (BT-32); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.05a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "deliver-to location (BG-15); deliver-to party (BG-13); legal registration (BT-30/BT-47); multiple or coded notes; party identifiers (BT-29/BT-46); project reference (BT-11); several payment means or terms; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.05a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "deliver-to party (BG-13); multiple or coded notes; party ids other than VAT number / e-mail address; project reference (BT-11); several payment means or terms"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.06a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "contract reference (BT-12); deliver-to location (BG-15); deliver-to party (BG-13); legal registration (BT-30/BT-47); multiple or coded notes; party identifiers (BT-29/BT-46); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.06a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "contract reference (BT-12); deliver-to party (BG-13); multiple or coded notes; party ids other than VAT number / e-mail address"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.07a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "invoice line period (BG-26); multiple or coded notes; party identifiers (BT-29/BT-46)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.07a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "invoice line period (BG-26); multiple or coded notes; party ids other than VAT number / e-mail address"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.08a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "contract reference (BT-12); item identifiers (BT-155); legal registration (BT-30/BT-47); sales order reference (BT-14); several payment means or terms; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.08a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "contract reference (BT-12); item identifiers (BT-155); sales order reference (BT-14); several payment means or terms; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.09a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "item identifiers (BT-155); legal registration (BT-30/BT-47); sales order reference (BT-14); several payment means or terms; tender reference (BT-17); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.09a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "item identifiers (BT-155); sales order reference (BT-14); several payment means or terms; supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.10a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "deliver-to location (BG-15); deliver-to party (BG-13); item identifiers (BT-155); legal registration (BT-30/BT-47); multiple or coded notes; party ids other than VAT number / e-mail address; sales order reference (BT-14); several payment means or terms; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.10a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "deliver-to party (BG-13); item identifiers (BT-155); multiple or coded notes; party ids other than VAT number / e-mail address; sales order reference (BT-14); seller tax registration (BT-32); several payment means or terms; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.11a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "item identifiers (BT-155); legal registration (BT-30/BT-47); sales order reference (BT-14); several payment means or terms; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.11a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "item identifiers (BT-155); sales order reference (BT-14); several payment means or terms; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.12a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "item identifiers (BT-155); legal registration (BT-30/BT-47); sales order reference (BT-14); several payment means or terms; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.12a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "item identifiers (BT-155); sales order reference (BT-14); several payment means or terms; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.13a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "multiple or coded notes; party ids other than VAT number / e-mail address; project reference (BT-11); sales order reference (BT-14)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.13a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "multiple or coded notes; party ids other than VAT number / e-mail address; project reference (BT-11); sales order reference (BT-14); seller tax registration (BT-32)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.14a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "address lines 2/3 and country subdivision; deliver-to location (BG-15); deliver-to party (BG-13); multiple or coded notes; party identifiers (BT-29/BT-46); payee (BG-10); sales order reference (BT-14); tax representative (BG-11); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.14a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "address lines 2/3 and country subdivision; deliver-to party (BG-13); multiple or coded notes; party ids other than VAT number / e-mail address; payee (BG-10); sales order reference (BT-14); tax representative (BG-11)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.15a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "contract reference (BT-12); item identifiers (BT-155); multiple or coded notes; project reference (BT-11); supporting documents (BG-24)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.15a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "contract reference (BT-12); item identifiers (BT-155); multiple or coded notes; payment account name (BT-85); project reference (BT-11); supporting documents (BG-24)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.17a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "invoice line period (BG-26); item classification (BT-158); item identifiers (BT-155); legal registration (BT-30/BT-47); line notes (BT-127); multiple or coded notes; order line reference (BT-132); party identifiers (BT-29/BT-46); rounding amount (BT-114); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.17a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "invoice line period (BG-26); item classification (BT-158); item identifiers (BT-155); multiple or coded notes; order line reference (BT-132); party ids other than VAT number / e-mail address; rounding amount (BT-114); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.18a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "deliver-to location (BG-15); deliver-to party (BG-13); document type 384 (only 380); legal registration (BT-30/BT-47); multiple or coded notes; party identifiers (BT-29/BT-46); preceding invoice reference (BG-3); project reference (BT-11); several payment means or terms; trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.18a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "deliver-to party (BG-13); document type 384 (only 380); multiple or coded notes; party ids other than VAT number / e-mail address; preceding invoice reference (BG-3); project reference (BT-11); several payment means or terms"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.19a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "deliver-to location (BG-15); deliver-to party (BG-13); legal registration (BT-30/BT-47); multiple or coded notes; party identifiers (BT-29/BT-46); project reference (BT-11); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.19a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "deliver-to party (BG-13); multiple or coded notes; party ids other than VAT number / e-mail address; project reference (BT-11)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.20a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "allowances/charges (BG-20/BG-21/BG-27/BG-28); deliver-to location (BG-15); deliver-to party (BG-13); document type 389 (only 380); gross price / price discount (BT-147/BT-148); invoice line period (BG-26); multiple or coded notes; price base quantity (BT-149); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.20a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "deliver-to party (BG-13); document type 389 (only 380); gross price / price discount (BT-147/BT-148); invoice line period (BG-26); multiple or coded notes; payment account name (BT-85); payment means text (BT-82)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.21a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "allowances/charges (BG-20/BG-21/BG-27/BG-28); gross price / price discount (BT-147/BT-148); item identifiers (BT-155); party identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/01.21a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "allowances/charges (BG-20/BG-21/BG-27/BG-28); gross price / price discount (BT-147/BT-148); item identifiers (BT-155); party ids other than VAT number / e-mail address; payment account name (BT-85); payment means text (BT-82); seller tax registration (BT-32)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/02.01a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT accounting currency (BT-6); VAT exemption reason code (BT-121); VAT point date (BT-7); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to location (BG-15); deliver-to party (BG-13); invoice line period (BG-26); item classification (BT-158); item identifiers (BT-155); legal registration (BT-30/BT-47); line notes (BT-127); multiple or coded notes; order line reference (BT-132); party identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; payee (BG-10); project reference (BT-11); sales order reference (BT-14); supporting documents (BG-24); tax representative (BG-11); tender reference (BT-17); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/02.01a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT accounting currency (BT-6); VAT point date (BT-7); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to party (BG-13); invoice line period (BG-26); item classification (BT-158); item identifiers (BT-155); multiple or coded notes; order line reference (BT-132); party global identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; payee (BG-10); payment account name (BT-85); project reference (BT-11); rounding amount (BT-114); sales order reference (BT-14); seller tax registration (BT-32); supporting documents (BG-24); tax representative (BG-11); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/02.02a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT accounting currency (BT-6); VAT exemption reason code (BT-121); VAT point date (BT-7); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to location (BG-15); deliver-to party (BG-13); invoice line period (BG-26); item classification (BT-158); item identifiers (BT-155); legal registration (BT-30/BT-47); line notes (BT-127); multiple or coded notes; order line reference (BT-132); party identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; payee (BG-10); project reference (BT-11); sales order reference (BT-14); supporting documents (BG-24); tax representative (BG-11); tender reference (BT-17); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/02.02a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT accounting currency (BT-6); VAT point date (BT-7); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to party (BG-13); invoice line period (BG-26); item classification (BT-158); item identifiers (BT-155); multiple or coded notes; order line reference (BT-132); party global identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; payee (BG-10); payment account name (BT-85); project reference (BT-11); rounding amount (BT-114); sales order reference (BT-14); seller tax registration (BT-32); supporting documents (BG-24); tax representative (BG-11); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/02.03a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT accounting currency (BT-6); VAT exemption reason code (BT-121); VAT point date (BT-7); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to location (BG-15); deliver-to party (BG-13); invoice line period (BG-26); item classification (BT-158); item identifiers (BT-155); legal registration (BT-30/BT-47); line notes (BT-127); multiple or coded notes; order line reference (BT-132); party identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; payee (BG-10); project reference (BT-11); sales order reference (BT-14); supporting documents (BG-24); tax representative (BG-11); tender reference (BT-17); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/02.03a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT accounting currency (BT-6); VAT point date (BT-7); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to party (BG-13); invoice line period (BG-26); item classification (BT-158); item identifiers (BT-155); multiple or coded notes; order line reference (BT-132); party global identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; payee (BG-10); payment account name (BT-85); project reference (BT-11); rounding amount (BT-114); sales order reference (BT-14); seller tax registration (BT-32); supporting documents (BG-24); tax representative (BG-11); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/02.04a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT accounting currency (BT-6); VAT exemption reason code (BT-121); VAT point date (BT-7); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to location (BG-15); deliver-to party (BG-13); invoice line period (BG-26); item classification (BT-158); item identifiers (BT-155); legal registration (BT-30/BT-47); line notes (BT-127); multiple or coded notes; order line reference (BT-132); party identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; payee (BG-10); project reference (BT-11); sales order reference (BT-14); supporting documents (BG-24); tax representative (BG-11); tender reference (BT-17); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/02.04a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT accounting currency (BT-6); VAT point date (BT-7); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to party (BG-13); invoice line period (BG-26); item classification (BT-158); item identifiers (BT-155); multiple or coded notes; order line reference (BT-132); party global identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; payee (BG-10); payment account name (BT-85); project reference (BT-11); rounding amount (BT-114); sales order reference (BT-14); seller tax registration (BT-32); supporting documents (BG-24); tax representative (BG-11); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/02.05a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT exemption reason code (BT-121); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); legal registration (BT-30/BT-47); party identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/02.05a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); party global identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; payment account name (BT-85); seller tax registration (BT-32); supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/02.06a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "address lines 2/3 and country subdivision; contract reference (BT-12); legal registration (BT-30/BT-47); party identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/02.06a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "address lines 2/3 and country subdivision; contract reference (BT-12); party global identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; payment account name (BT-85); seller tax registration (BT-32); supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/03.01a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "contract reference (BT-12); direct debit (BG-19); invoice line period (BG-26); line notes (BT-127); party identifiers (BT-29/BT-46); supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/03.01a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "contract reference (BT-12); direct debit (BG-19); invoice line period (BG-26); party ids other than VAT number / e-mail address; supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/03.02a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "card payment (BG-18); contract reference (BT-12); item identifiers (BT-155); multiple or coded notes; project reference (BT-11); supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/03.02a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "card payment (BG-18); contract reference (BT-12); item identifiers (BT-155); multiple or coded notes; project reference (BT-11); supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/03.03a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "card payment (BG-18); contract reference (BT-12); item identifiers (BT-155); multiple or coded notes; project reference (BT-11); supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/03.03a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "card payment (BG-18); contract reference (BT-12); item identifiers (BT-155); multiple or coded notes; project reference (BT-11); supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/03.04a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "contract reference (BT-12); direct debit (BG-19); invoice line period (BG-26); line notes (BT-127); party identifiers (BT-29/BT-46); supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/03.04a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "contract reference (BT-12); direct debit (BG-19); invoice line period (BG-26); party ids other than VAT number / e-mail address; supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/03.05a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "contract reference (BT-12); direct debit (BG-19); invoice line period (BG-26); line notes (BT-127); party identifiers (BT-29/BT-46); price base quantity (BT-149); supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/03.05a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "contract reference (BT-12); direct debit (BG-19); invoice line period (BG-26); party ids other than VAT number / e-mail address; supporting documents (BG-24); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/03.06a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "allowances/charges (BG-20/BG-21/BG-27/BG-28); gross price / price discount (BT-147/BT-148); multiple or coded notes; party identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/03.06a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "gross price / price discount (BT-147/BT-148); multiple or coded notes; party ids other than VAT number / e-mail address; payment account name (BT-85); payment means text (BT-82); seller tax registration (BT-32)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/03.07a-INVOICE_ubl.xml",
+    "formato": "XRechnung UBL",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT accounting currency (BT-6); VAT exemption reason code (BT-121); VAT point date (BT-7); accounting reference (BT-19/BT-133); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to location (BG-15); deliver-to party (BG-13); despatch advice reference (BT-16); gross price / price discount (BT-147/BT-148); invoice line period (BG-26); item attributes (BG-32); item identifiers (BT-155); item identifiers (BT-157); legal registration (BT-30/BT-47); line notes (BT-127); line object identifier (BT-128); multiple or coded notes; order line reference (BT-132); party identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; payee (BG-10); preceding invoice reference (BG-3); price base quantity (BT-149); project reference (BT-11); receiving advice reference (BT-15); sales order reference (BT-14); several payment means or terms; supporting documents (BG-24); tax representative (BG-11); tender reference (BT-17); trading name (BT-28/BT-45)"
+    }
+   },
+   {
+    "archivo": "xrechnung-testsuite/03.07a-INVOICE_uncefact.xml",
+    "formato": "XRechnung CII",
+    "valida": true,
+    "errores": [],
+    "conversion": {
+     "estado": "rechazada_explicitamente",
+     "motivo": "VAT accounting currency (BT-6); VAT point date (BT-7); accounting reference (BT-19/BT-133); address lines 2/3 and country subdivision; allowances/charges (BG-20/BG-21/BG-27/BG-28); contract reference (BT-12); deliver-to party (BG-13); despatch advice reference (BT-16); gross price / price discount (BT-147/BT-148); invoice line period (BG-26); item attributes (BG-32); item identifiers (BT-155); item identifiers (BT-156); item identifiers (BT-157); line object identifier (BT-128); multiple or coded notes; order line reference (BT-132); party global identifiers (BT-29/BT-46); party ids other than VAT number / e-mail address; payee (BG-10); payment account name (BT-85); payment means text (BT-82); preceding invoice reference (BG-3); project reference (BT-11); receiving advice reference (BT-15); rounding amount (BT-114); sales order reference (BT-14); seller tax registration (BT-32); several payment means or terms; supporting documents (BG-24); tax representative (BG-11); trading name (BT-28/BT-45)"
+    }
+   }
+  ]
+ },
+ "conversiones": {
+  "muestras": {
+   "total": 12,
+   "correctas": 12,
+   "detalle": [
+    {
+     "muestra": "01-sonnenblume-stadt",
+     "de": "cii",
+     "a": "ubl",
+     "salida_valida": true,
+     "sin_perdida": true,
+     "ida_y_vuelta_identica": true
+    },
+    {
+     "muestra": "01-sonnenblume-stadt",
+     "de": "ubl",
+     "a": "cii",
+     "salida_valida": true,
+     "sin_perdida": true,
+     "ida_y_vuelta_identica": true
+    },
+    {
+     "muestra": "02-nubeflow-saas-de",
+     "de": "cii",
+     "a": "ubl",
+     "salida_valida": true,
+     "sin_perdida": true,
+     "ida_y_vuelta_identica": true
+    },
+    {
+     "muestra": "02-nubeflow-saas-de",
+     "de": "ubl",
+     "a": "cii",
+     "salida_valida": true,
+     "sin_perdida": true,
+     "ida_y_vuelta_identica": true
+    },
+    {
+     "muestra": "03-ardoise-boulangerie",
+     "de": "cii",
+     "a": "ubl",
+     "salida_valida": true,
+     "sin_perdida": true,
+     "ida_y_vuelta_identica": true
+    },
+    {
+     "muestra": "03-ardoise-boulangerie",
+     "de": "ubl",
+     "a": "cii",
+     "salida_valida": true,
+     "sin_perdida": true,
+     "ida_y_vuelta_identica": true
+    },
+    {
+     "muestra": "04-villanueva-sonnenblume",
+     "de": "cii",
+     "a": "ubl",
+     "salida_valida": true,
+     "sin_perdida": true,
+     "ida_y_vuelta_identica": true
+    },
+    {
+     "muestra": "04-villanueva-sonnenblume",
+     "de": "ubl",
+     "a": "cii",
+     "salida_valida": true,
+     "sin_perdida": true,
+     "ida_y_vuelta_identica": true
+    },
+    {
+     "muestra": "05-akademie-schulung",
+     "de": "cii",
+     "a": "ubl",
+     "salida_valida": true,
+     "sin_perdida": true,
+     "ida_y_vuelta_identica": true
+    },
+    {
+     "muestra": "05-akademie-schulung",
+     "de": "ubl",
+     "a": "cii",
+     "salida_valida": true,
+     "sin_perdida": true,
+     "ida_y_vuelta_identica": true
+    },
+    {
+     "muestra": "06-cuadernia-atelier",
+     "de": "cii",
+     "a": "ubl",
+     "salida_valida": true,
+     "sin_perdida": true,
+     "ida_y_vuelta_identica": true
+    },
+    {
+     "muestra": "06-cuadernia-atelier",
+     "de": "ubl",
+     "a": "cii",
+     "salida_valida": true,
+     "sin_perdida": true,
+     "ida_y_vuelta_identica": true
+    }
+   ]
+  },
+  "corpus_oficial": {
+   "convertidas_validas_sin_perdida": 2,
+   "rechazadas_explicitamente": 97,
+   "convertidas_mal": 0
+  }
+ },
+ "factur_x": {
+  "total": 6,
+  "pdfa3b_pass": 6,
+  "xml_identico": 6,
+  "xml_valido": 6,
+  "verapdf": "veraPDF 1.30.4, perfil PDF/A-3B",
+  "detalle": [
+   {
+    "archivo": "01-sonnenblume-stadt.pdf",
+    "perfil": "xrechnung",
+    "bytes": 41941,
+    "xml_extraido_identico": true,
+    "xml_extraido_valido": true,
+    "validacion_api_pdf": "XRechnung CII",
+    "verapdf_pdfa_3b": true
+   },
+   {
+    "archivo": "02-nubeflow-saas-de.pdf",
+    "perfil": "xrechnung",
+    "bytes": 41696,
+    "xml_extraido_identico": true,
+    "xml_extraido_valido": true,
+    "validacion_api_pdf": "XRechnung CII",
+    "verapdf_pdfa_3b": true
+   },
+   {
+    "archivo": "03-ardoise-boulangerie.pdf",
+    "perfil": "en16931",
+    "bytes": 41782,
+    "xml_extraido_identico": true,
+    "xml_extraido_valido": true,
+    "validacion_api_pdf": "Factur-X / ZUGFeRD (CII)",
+    "verapdf_pdfa_3b": true
+   },
+   {
+    "archivo": "04-villanueva-sonnenblume.pdf",
+    "perfil": "en16931",
+    "bytes": 41963,
+    "xml_extraido_identico": true,
+    "xml_extraido_valido": true,
+    "validacion_api_pdf": "Factur-X / ZUGFeRD (CII)",
+    "verapdf_pdfa_3b": true
+   },
+   {
+    "archivo": "05-akademie-schulung.pdf",
+    "perfil": "xrechnung",
+    "bytes": 41940,
+    "xml_extraido_identico": true,
+    "xml_extraido_valido": true,
+    "validacion_api_pdf": "XRechnung CII",
+    "verapdf_pdfa_3b": true
+   },
+   {
+    "archivo": "06-cuadernia-atelier.pdf",
+    "perfil": "en16931",
+    "bytes": 41371,
+    "xml_extraido_identico": true,
+    "xml_extraido_valido": true,
+    "validacion_api_pdf": "Factur-X / ZUGFeRD (CII)",
+    "verapdf_pdfa_3b": true
+   }
+  ]
+ },
+ "api": {
+  "health": true,
+  "validate_valida": true,
+  "validate_invalida_con_explicacion_es": true,
+  "validate_pdf_facturx": true,
+  "convert_ubl_a_cii": true,
+  "convert_rechaza_lo_no_cubierto_422": true,
+  "invoices_xml_xrechnung": true,
+  "invoices_facturx_pdf": true,
+  "extract": true,
+  "invoices_rechaza_json_invalido_422": true,
+  "rechaza_doctype_xxe": true,
+  "todo_ok": true
+ },
+ "segundos_total": 6.9
+}

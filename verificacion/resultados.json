@@ -1,0 +1,110 @@
+{
+ "fecha": "2026-12-02",
+ "artefactos_oficiales": {
+  "en16931_schematron": "1.3.17",
+  "xrechnung_schematron": "2.6.0 (XRechnung 3.0.2)",
+  "xsd_cii": "UN/CEFACT D16B",
+  "xsd_facturx": "Factur-X 1.09 EN16931 (factur-x 7.10)",
+  "xsd_ubl": "OASIS UBL 2.1"
+ },
+ "facturas_de_prueba": {
+  "validas_ficticias": "12/12 detectadas como válidas",
+  "corpus_oficial": "99/99 detectadas como válidas",
+  "errores_sembrados": "30/30 rechazadas con la regla esperada (28 solo con artefactos oficiales)",
+  "falsos_positivos": 0,
+  "segundos_por_factura": 0.0114
+ },
+ "conversiones": {
+  "muestras": "12/12 válidas, sin pérdida e ida y vuelta idéntica",
+  "corpus_oficial": {
+   "convertidas_validas_sin_perdida": 2,
+   "rechazadas_explicitamente": 97,
+   "convertidas_mal": 0
+  }
+ },
+ "factur_x": {
+  "pdfa_3b_verapdf": "6/6",
+  "xml_incrustado_identico": "6/6",
+  "xml_incrustado_valido": "6/6"
+ },
+ "api_http": {
+  "health": true,
+  "validate_valida": true,
+  "validate_invalida_con_explicacion_es": true,
+  "validate_pdf_facturx": true,
+  "convert_ubl_a_cii": true,
+  "convert_rechaza_lo_no_cubierto_422": true,
+  "invoices_xml_xrechnung": true,
+  "invoices_facturx_pdf": true,
+  "extract": true,
+  "invoices_rechaza_json_invalido_422": true,
+  "rechaza_doctype_xxe": true,
+  "todo_ok": true
+ },
+ "revisor_navegador": {
+  "uso": {
+   "valida": {
+    "resultado": "ok",
+    "texto": "Las 20 reglas rápidas se cumplen",
+    "oficial": "Validación oficial (API, precalculada): válida, 0 errores."
+   },
+   "con_error": {
+    "resultado": "fallos",
+    "fallos": "BR-CO-16",
+    "oficial": "Validación oficial (API, precalculada): no válida — BR-CO-16."
+   },
+   "archivo_propio": {
+    "resultado": "fallos",
+    "fallos": "BR-CO-25"
+   },
+   "xml_danado": "error"
+  },
+  "navegador_vs_python": {
+   "muestras": 42,
+   "diferencias": []
+  }
+ },
+ "sitio": {
+  "axe_violaciones_total": 0,
+  "paginas_x_modos": 4,
+  "errores_js": 0,
+  "archivos": {
+   "/muestras/pdf/03-ardoise-boulangerie.pdf": true,
+   "/muestras/xml/02-nubeflow-saas-de.ubl.xml": true,
+   "/muestras/json/04-villanueva-sonnenblume.json": true,
+   "/sitemap.xml": true,
+   "/og.png": true
+  },
+  "movil_sin_scroll_horizontal": true
+ },
+ "pruebas": {
+  "ejecutadas": 15,
+  "ok": true,
+  "saltadas": 0
+ },
+ "detalle": "verificacion/evaluacion.json",
+ "criterios": {
+  "corpus_oficial_todo_valido": true,
+  "muestras_ficticias_validas": true,
+  "30_errores_sembrados_detectados_con_su_regla": true,
+  "conversiones_muestras_correctas": true,
+  "corpus_oficial_ninguna_conversion_erronea": true,
+  "factur_x_pdfa3b_verapdf": true,
+  "factur_x_xml_identico_y_valido": true,
+  "api_http_real_ok": true,
+  "revisor_usado_valida": true,
+  "revisor_usado_error": true,
+  "revisor_archivo_propio": true,
+  "revisor_xml_danado_controlado": true,
+  "navegador_igual_que_python_42_muestras": true,
+  "descargas_servidas": true,
+  "axe_0": true,
+  "movil_ok": true,
+  "sin_errores_js": true,
+  "pruebas_ok": true
+ },
+ "notas": {
+  "corpus_oficial_conversion": "La mayoría de los ejemplos oficiales usan campos que el modelo común no cubre: se rechazan con lista explícita (decisión documentada), no se convierten mal.",
+  "reglas_complementarias": "2 de los 30 errores (E22, E26) los detecta una comprobación propia: BR-CO-25 no está en el Schematron oficial 1.3.17 y BR-DE-21 oficial es solo un aviso."
+ }
+}

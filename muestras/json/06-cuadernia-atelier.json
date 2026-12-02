@@ -1,0 +1,21 @@
+{
+  "_demo": "Factura ficticia. SaaS español factura a una empresa francesa: inversión del sujeto pasivo (AE), Factur-X EN 16931. Fictitious.",
+  "perfil": "en16931",
+  "numero": "CU-2026-7781",
+  "fecha": "2026-12-01",
+  "vencimiento": "2026-12-15",
+  "moneda": "EUR",
+  "referencia_comprador": "Atelier-SaaS-2027",
+  "condiciones_pago": "Payment within 14 days.",
+  "medio_pago": "58",
+  "iban": "ES5399990000000000012345",
+  "motivos_exencion": {"AE": "Autoliquidation / Reverse charge"},
+  "vendedor": {"nombre": "Cuadernia Apps S.L. (demo)", "calle": "Plaza del Libro 2", "cp": "28004", "ciudad": "Madrid", "pais": "ES",
+               "id_iva": "ESB22222222", "email": "billing@cuadernia.example"},
+  "comprador": {"nombre": "Atelier Lumière SARL (demo)", "calle": "8 rue de la Lumière", "cp": "75011", "ciudad": "Paris", "pais": "FR",
+                "id_iva": "FR22000000000", "email": "compta@atelier-lumiere.example"},
+  "lineas": [
+    {"id": "1", "nombre": "Cuadernia Pro annual licence (10 users)", "cantidad": 10, "unidad": "C62", "precio": 96, "iva_categoria": "AE", "iva_tasa": 0},
+    {"id": "2", "nombre": "Onboarding session", "cantidad": 2, "unidad": "HUR", "precio": 75, "iva_categoria": "AE", "iva_tasa": 0}
+  ]
+}

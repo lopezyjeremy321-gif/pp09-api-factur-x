@@ -1,0 +1,23 @@
+{
+  "_demo": "Factura ficticia. Taller español repara la furgoneta de reparto de una panadería alemana: servicio B2B intracomunitario, inversión del sujeto pasivo (AE), Factur-X EN 16931. Fictitious.",
+  "perfil": "en16931",
+  "numero": "TMV-2026-0042",
+  "fecha": "2026-11-18",
+  "vencimiento": "2026-12-18",
+  "entrega": "2026-11-17",
+  "moneda": "EUR",
+  "referencia_comprador": "Lieferwagen B-SB 2026",
+  "condiciones_pago": "Pago a 30 días por transferencia.",
+  "medio_pago": "58",
+  "iban": "ES5399990000000000012345",
+  "motivos_exencion": {"AE": "Inversión del sujeto pasivo / Reverse charge (art. 196 Directiva 2006/112/CE)"},
+  "vendedor": {"nombre": "Taller Mecánico Villanueva (demo)", "calle": "Avenida del Puerto 88", "cp": "03001", "ciudad": "Alicante", "pais": "ES",
+               "id_iva": "ESB11111111", "email": "facturas@tallervillanueva.example"},
+  "comprador": {"nombre": "Bäckerei Sonnenblume (demo)", "calle": "Lindenstraße 12", "cp": "10115", "ciudad": "Berlin", "pais": "DE",
+                "id_iva": "DE000000001", "email": "rechnung@sonnenblume.example"},
+  "lineas": [
+    {"id": "1", "nombre": "Mano de obra: cambio de embrague", "cantidad": 3.5, "unidad": "HUR", "precio": 45, "iva_categoria": "AE", "iva_tasa": 0},
+    {"id": "2", "nombre": "Kit de embrague", "cantidad": 1, "unidad": "H87", "precio": 312.4, "iva_categoria": "AE", "iva_tasa": 0},
+    {"id": "3", "nombre": "Líquido de frenos DOT 4 (1 l)", "cantidad": 1, "unidad": "LTR", "precio": 14.9, "iva_categoria": "AE", "iva_tasa": 0}
+  ]
+}

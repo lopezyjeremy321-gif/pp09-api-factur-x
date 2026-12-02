@@ -1,0 +1,42 @@
+{
+ "axe": {
+  "/factur-x-api/ light": [],
+  "/es/api-factur-x/ light": [],
+  "/factur-x-api/ dark": [],
+  "/es/api-factur-x/ dark": []
+ },
+ "navegador_vs_python": {
+  "muestras": 42,
+  "diferencias": []
+ },
+ "movil_sin_scroll_horizontal /factur-x-api/": true,
+ "movil_sin_scroll_horizontal /es/api-factur-x/": true,
+ "movil_sin_scroll_horizontal /": true,
+ "movil_sin_scroll_horizontal /es/": true,
+ "uso_revisor": {
+  "valida": {
+   "resultado": "ok",
+   "texto": "Las 20 reglas rápidas se cumplen",
+   "oficial": "Validación oficial (API, precalculada): válida, 0 errores."
+  },
+  "con_error": {
+   "resultado": "fallos",
+   "fallos": "BR-CO-16",
+   "oficial": "Validación oficial (API, precalculada): no válida — BR-CO-16."
+  },
+  "archivo_propio": {
+   "resultado": "fallos",
+   "fallos": "BR-CO-25"
+  },
+  "xml_danado": "error"
+ },
+ "archivos": {
+  "/muestras/pdf/03-ardoise-boulangerie.pdf": true,
+  "/muestras/xml/02-nubeflow-saas-de.ubl.xml": true,
+  "/muestras/json/04-villanueva-sonnenblume.json": true,
+  "/sitemap.xml": true,
+  "/og.png": true
+ },
+ "errores_js": [],
+ "axe_total": 0
+}
