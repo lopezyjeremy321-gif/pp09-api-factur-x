@@ -1,0 +1,18 @@
+{
+  "/factur-x-api/": {
+    "title": "Factur-X and XRechnung API for developers, open source",
+    "description": "Open-source Python API to generate, validate and convert EN 16931 e-invoices (Factur-X, ZUGFeRD, XRechnung CII/UBL) with the official CEN and KoSIT rules."
+  },
+  "/": {
+    "title": "Factur-X and XRechnung API for developers, open source",
+    "description": "Open-source Python API to generate, validate and convert EN 16931 e-invoices (Factur-X, ZUGFeRD, XRechnung CII/UBL) with the official CEN and KoSIT rules."
+  },
+  "/es/api-factur-x/": {
+    "title": "API Factur-X y XRechnung de código abierto en Python",
+    "description": "API abierta en Python para generar, validar y convertir facturas electrónicas EN 16931 (Factur-X, ZUGFeRD, XRechnung CII/UBL) con las reglas oficiales."
+  },
+  "/es/": {
+    "title": "API Factur-X y XRechnung de código abierto en Python",
+    "description": "API abierta en Python para generar, validar y convertir facturas electrónicas EN 16931 (Factur-X, ZUGFeRD, XRechnung CII/UBL) con las reglas oficiales."
+  }
+}
