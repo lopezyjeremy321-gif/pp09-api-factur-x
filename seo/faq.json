@@ -1,0 +1,106 @@
+{
+  "/": [
+    {
+      "q": "Is this Factur-X and XRechnung API open source?",
+      "a": "Yes, the code is MIT-licensed and on GitHub. The official EN 16931 and KoSIT validation artefacts it uses keep their own licences (EUPL-1.2 and Apache-2.0)."
+    },
+    {
+      "q": "Does the API validate invoices against the official XRechnung and EN 16931 rules?",
+      "a": "Yes, every document is checked with XSD plus the official EN 16931 and XRechnung Schematron, the same rules public validators use. In the test run it accepted 99 of 99 official CEN and KoSIT example invoices, at about 0.011 s per invoice."
+    },
+    {
+      "q": "Can it send my e-invoices through Peppol or a French approved platform?",
+      "a": "No. It produces and checks documents, but it is not a Peppol access point or an approved platform (plateforme agréée); transmission goes through a provider you choose."
+    },
+    {
+      "q": "What happens if I convert a CII invoice to UBL and some fields are not supported?",
+      "a": "The API returns a 422 listing the unsupported fields instead of silently dropping them. On the official corpus it converted 2 invoices and refused 97, with 0 wrong conversions."
+    },
+    {
+      "q": "Does it support credit notes, allowances or Spain's Verifactu?",
+      "a": "Not yet. Credit notes, allowances/charges and several other EN 16931 groups are not in the common model, and there is no Verifactu module because it is a separate Spanish system."
+    },
+    {
+      "q": "Can you integrate it into my Stripe or ERP billing flow?",
+      "a": "Yes, as an integration service: into Stripe, your ERP or your own code, with tests on your real invoice data and a transmission provider of your choice."
+    }
+  ],
+  "/factur-x-api/": [
+    {
+      "q": "Is this Factur-X and XRechnung API open source?",
+      "a": "Yes, the code is MIT-licensed and on GitHub. The official EN 16931 and KoSIT validation artefacts it uses keep their own licences (EUPL-1.2 and Apache-2.0)."
+    },
+    {
+      "q": "Does the API validate invoices against the official XRechnung and EN 16931 rules?",
+      "a": "Yes, every document is checked with XSD plus the official EN 16931 and XRechnung Schematron, the same rules public validators use. In the test run it accepted 99 of 99 official CEN and KoSIT example invoices, at about 0.011 s per invoice."
+    },
+    {
+      "q": "Can it send my e-invoices through Peppol or a French approved platform?",
+      "a": "No. It produces and checks documents, but it is not a Peppol access point or an approved platform (plateforme agréée); transmission goes through a provider you choose."
+    },
+    {
+      "q": "What happens if I convert a CII invoice to UBL and some fields are not supported?",
+      "a": "The API returns a 422 listing the unsupported fields instead of silently dropping them. On the official corpus it converted 2 invoices and refused 97, with 0 wrong conversions."
+    },
+    {
+      "q": "Does it support credit notes, allowances or Spain's Verifactu?",
+      "a": "Not yet. Credit notes, allowances/charges and several other EN 16931 groups are not in the common model, and there is no Verifactu module because it is a separate Spanish system."
+    },
+    {
+      "q": "Can you integrate it into my Stripe or ERP billing flow?",
+      "a": "Yes, as an integration service: into Stripe, your ERP or your own code, with tests on your real invoice data and a transmission provider of your choice."
+    }
+  ],
+  "/es/": [
+    {
+      "q": "¿La API de Factur-X y XRechnung es de código abierto?",
+      "a": "Sí, el código tiene licencia MIT y está en GitHub. Los artefactos oficiales de validación de EN 16931 y KoSIT que usa conservan sus propias licencias (EUPL-1.2 y Apache-2.0)."
+    },
+    {
+      "q": "¿La API valida las facturas con las reglas oficiales de XRechnung y EN 16931?",
+      "a": "Sí, cada documento se comprueba con XSD y los Schematron oficiales de EN 16931 y XRechnung, las mismas reglas que usan los validadores públicos. En la prueba aceptó las 99 facturas de ejemplo oficiales de CEN y KoSIT, a unos 0,011 s por factura."
+    },
+    {
+      "q": "¿Puedo enviar mis facturas electrónicas por Peppol o por una plataforma autorizada de Francia con esta API?",
+      "a": "No. Genera y comprueba documentos, pero no es un punto de acceso Peppol ni una plataforma autorizada; el envío va por el proveedor que usted elija."
+    },
+    {
+      "q": "¿Qué pasa si convierto una factura CII a UBL y hay campos que no se admiten?",
+      "a": "La API devuelve un 422 con la lista de campos no admitidos en lugar de descartarlos en silencio. Sobre el corpus oficial convirtió 2 facturas y rechazó 97, con 0 conversiones erróneas."
+    },
+    {
+      "q": "¿Admite notas de crédito, descuentos o Verifactu de España?",
+      "a": "Todavía no. Las notas de crédito, los descuentos/cargos y otros grupos de EN 16931 aún no están en el modelo común, y no hay módulo Verifactu porque es otro sistema."
+    },
+    {
+      "q": "¿Puede integrarla en mi facturación con Stripe o con mi ERP?",
+      "a": "Sí, como servicio de integración: en Stripe, su ERP o su propio código, con pruebas sobre sus datos reales y el proveedor de envío que usted elija."
+    }
+  ],
+  "/es/api-factur-x/": [
+    {
+      "q": "¿La API de Factur-X y XRechnung es de código abierto?",
+      "a": "Sí, el código tiene licencia MIT y está en GitHub. Los artefactos oficiales de validación de EN 16931 y KoSIT que usa conservan sus propias licencias (EUPL-1.2 y Apache-2.0)."
+    },
+    {
+      "q": "¿La API valida las facturas con las reglas oficiales de XRechnung y EN 16931?",
+      "a": "Sí, cada documento se comprueba con XSD y los Schematron oficiales de EN 16931 y XRechnung, las mismas reglas que usan los validadores públicos. En la prueba aceptó las 99 facturas de ejemplo oficiales de CEN y KoSIT, a unos 0,011 s por factura."
+    },
+    {
+      "q": "¿Puedo enviar mis facturas electrónicas por Peppol o por una plataforma autorizada de Francia con esta API?",
+      "a": "No. Genera y comprueba documentos, pero no es un punto de acceso Peppol ni una plataforma autorizada; el envío va por el proveedor que usted elija."
+    },
+    {
+      "q": "¿Qué pasa si convierto una factura CII a UBL y hay campos que no se admiten?",
+      "a": "La API devuelve un 422 con la lista de campos no admitidos en lugar de descartarlos en silencio. Sobre el corpus oficial convirtió 2 facturas y rechazó 97, con 0 conversiones erróneas."
+    },
+    {
+      "q": "¿Admite notas de crédito, descuentos o Verifactu de España?",
+      "a": "Todavía no. Las notas de crédito, los descuentos/cargos y otros grupos de EN 16931 aún no están en el modelo común, y no hay módulo Verifactu porque es otro sistema."
+    },
+    {
+      "q": "¿Puede integrarla en mi facturación con Stripe o con mi ERP?",
+      "a": "Sí, como servicio de integración: en Stripe, su ERP o su propio código, con pruebas sobre sus datos reales y el proveedor de envío que usted elija."
+    }
+  ]
+}
