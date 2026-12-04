@@ -42,13 +42,13 @@ PLAZOS = [
 
 T = {
     "en": {"path": "/factur-x-api/", "other": "/es/api-factur-x/", "ol": "Español", "lang_o": "es",
-           "title": "Factur-X & XRechnung API for developers · validated with the official rules",
-           "desc": "Open-source Python API to generate, validate and convert EN 16931 e-invoices (Factur-X / ZUGFeRD, XRechnung CII and UBL) with the official CEN and KoSIT validation artefacts. Real test results published.",
+           "title": "Factur-X and XRechnung API for SaaS teams | Jeiperd",
+           "desc": "Open-source Python API to generate, validate and convert Factur-X, ZUGFeRD and XRechnung e-invoices with official CEN and KoSIT rules. Try the checker.",
            "skip": "Skip to content", "tag": "P9 · e-invoicing API", "kicker": "For SaaS teams invoicing customers in Germany and France",
-           "h1": "Send Factur-X and XRechnung invoices without learning 200 pages of XML rules.",
+           "h1": "Factur-X and XRechnung API for SaaS teams invoicing customers in Germany and France",
            "hero": "A small Python API: you POST your invoice as JSON, it returns a valid XRechnung XML or a Factur-X PDF/A-3. Every document is checked with the same official schemas and Schematron rules that public validators use, and errors come back in plain English or Spanish.",
            "cta": "Try the checker", "cta2": "See the API", "cta3": "Hire me to integrate it",
-           "sheet_t": "Test report", "sheet_s": "run {fecha} · real numbers",
+           "sheet_t": "Test report", "sheet_s": "run {fecha} · measured results",
            "l1": "Official CEN + KoSIT example invoices accepted", "l1s": "EN 16931 1.3.17 examples and XRechnung 3.0.2 test suite",
            "l2": "Seeded errors caught with the right rule", "l2s": "{o} with the official artefacts alone; 2 need extra checks (see below)",
            "l3": "Conversions CII ↔ UBL, valid and lossless", "l3s": "round trip byte-identical on the 6 demo invoices",
@@ -85,13 +85,13 @@ T = {
            "hire_h": "Need it in your product?", "hire_p": "I integrate this into your billing flow (Stripe, your ERP or your own code), with tests on your real invoice data and a transmission provider of your choice.",
            "hire_l": "Integration service", "foot": "Jeremy López · Jeiperd Solutions · Dominican Republic (UTC-4)"},
     "es": {"path": "/es/api-factur-x/", "other": "/factur-x-api/", "ol": "English", "lang_o": "en",
-           "title": "API Factur-X y XRechnung para desarrolladores · validada con las reglas oficiales",
-           "desc": "API abierta en Python para generar, validar y convertir facturas electrónicas EN 16931 (Factur-X / ZUGFeRD, XRechnung CII y UBL) con los artefactos oficiales de validación de CEN y KoSIT. Resultados reales publicados.",
+           "title": "API Factur-X y XRechnung para equipos SaaS | Jeiperd",
+           "desc": "API abierta en Python para generar, validar y convertir facturas Factur-X, ZUGFeRD y XRechnung con las reglas oficiales de CEN y KoSIT. Pruebe el revisor.",
            "skip": "Saltar al contenido", "tag": "P9 · API de factura electrónica", "kicker": "Para equipos SaaS que facturan a clientes en Alemania y Francia",
-           "h1": "Emita facturas Factur-X y XRechnung sin aprenderse 200 páginas de reglas XML.",
+           "h1": "API Factur-X y XRechnung para equipos SaaS que facturan a clientes en Alemania y Francia",
            "hero": "Una API pequeña en Python: envía la factura en JSON y devuelve un XML XRechnung válido o un PDF/A-3 Factur-X. Cada documento se comprueba con los mismos esquemas y reglas Schematron oficiales que usan los validadores públicos, y los errores vuelven explicados en español o inglés.",
            "cta": "Pruebe el revisor", "cta2": "Ver la API", "cta3": "Contrátame para integrarla",
-           "sheet_t": "Informe de pruebas", "sheet_s": "ejecutado el {fecha} · cifras reales",
+           "sheet_t": "Informe de pruebas", "sheet_s": "ejecutado el {fecha} · cifras medidas",
            "l1": "Facturas de ejemplo oficiales de CEN y KoSIT aceptadas", "l1s": "ejemplos EN 16931 1.3.17 y test suite XRechnung 3.0.2",
            "l2": "Errores sembrados detectados con la regla correcta", "l2s": "{o} solo con los artefactos oficiales; 2 necesitan comprobaciones extra (ver abajo)",
            "l3": "Conversiones CII ↔ UBL válidas y sin pérdida", "l3s": "ida y vuelta idéntica byte a byte en las 6 facturas demo",
@@ -190,7 +190,7 @@ curl -s -X POST "http://127.0.0.1:4611/v1/validate?lang=""" + lang + """" --data
     return head(lang, t) + f"""<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
 <body><a class="skip" href="#main">{t["skip"]}</a>
 <header class="hallmark"><div class="bar"><span>{t["tag"]}</span><a href="{t["other"]}" hreflang="{t["lang_o"]}" lang="{t["lang_o"]}">{t["ol"]}</a></div>
-<div class="hero"><div><p class="kicker">{E(t["kicker"])}</p><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p>
+<div class="hero"><div><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p>
 <p class="acciones"><a class="cta" href="#revisar">{t["cta"]}</a><a class="cta sec" href="#api">{t["cta2"]}</a></p></div>{hoja(lang, t)}</div></header>
 <main id="main" class="wrap">
 <section aria-labelledby="h-why"><h2 id="h-why">{t["why_h"]}</h2><p class="lead">{E(t["why_p"])}</p>
@@ -212,7 +212,7 @@ curl -s -X POST "http://127.0.0.1:4611/v1/validate?lang=""" + lang + """" --data
 <section aria-labelledby="h-no"><h2 id="h-no">{t["no_h"]}</h2><ul class="no">{"".join(f"<li>{E(x)}</li>" for x in t["no"])}</ul></section>
 <section aria-labelledby="h-lic"><h2 id="h-lic">{t["lic_h"]}</h2><div class="scroll"><table class="tabla"><tbody>{lic}</tbody></table></div></section>
 <section id="contacto" aria-labelledby="h-hire"><h2 id="h-hire">{t["hire_h"]}</h2><p class="lead">{E(t["hire_p"])}</p>
-<p class="acciones"><a class="cta" href="{N14}{"/es/factura-electronica/" if es else "/e-invoicing/"}">{t["hire_l"]}</a> <a class="cta sec" href="{CAL}">{"Agenda 15 minutos" if es else "Book 15 minutes"}</a></p>
+<p class="acciones"><a class="cta sec" href="{N14}{"/es/factura-electronica/" if es else "/e-invoicing/"}">{t["hire_l"]}</a> <a class="cta sec" href="{CAL}">{"Agenda 15 minutos" if es else "Book 15 minutes"}</a></p>
 <p><a href="mailto:{MAIL}">{MAIL}</a></p></section>
 </main><footer class="wrap"><p>{t["foot"]} · <a href="{REPO}">GitHub</a></p></footer><script src="/rapidas.js"></script></body></html>"""
 

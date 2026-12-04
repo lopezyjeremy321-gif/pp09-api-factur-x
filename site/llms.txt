@@ -1,10 +1,10 @@
-# Factur-X and XRechnung API for developers, open source
+# Factur-X and XRechnung API for SaaS teams
 
-> Open-source Python API to generate, validate and convert EN 16931 e-invoices (Factur-X, ZUGFeRD, XRechnung CII/UBL) with the official CEN and KoSIT rules.
+> Open-source Python API to generate, validate and convert Factur-X, ZUGFeRD and XRechnung e-invoices with official CEN and KoSIT rules. Try the checker.
 
 ## Pages
-- [Factur-X and XRechnung API for developers, open source](https://pp09-api-factur-x.vercel.app/factur-x-api/): Open-source Python API to generate, validate and convert EN 16931 e-invoices (Factur-X, ZUGFeRD, XRechnung CII/UBL) with the official CEN and KoSIT rules.
-- [API Factur-X y XRechnung de código abierto en Python](https://pp09-api-factur-x.vercel.app/es/api-factur-x/): API abierta en Python para generar, validar y convertir facturas electrónicas EN 16931 (Factur-X, ZUGFeRD, XRechnung CII/UBL) con las reglas oficiales.
+- [Factur-X and XRechnung API for SaaS teams | Jeiperd](https://pp09-api-factur-x.vercel.app/factur-x-api/): Open-source Python API to generate, validate and convert Factur-X, ZUGFeRD and XRechnung e-invoices with official CEN and KoSIT rules. Try the checker.
+- [API Factur-X y XRechnung para equipos SaaS | Jeiperd](https://pp09-api-factur-x.vercel.app/es/api-factur-x/): API abierta en Python para generar, validar y convertir facturas Factur-X, ZUGFeRD y XRechnung con las reglas oficiales de CEN y KoSIT. Pruebe el revisor.
 
 ## About
 - Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/
